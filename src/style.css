@@ -1,0 +1,222 @@
+/* шрифт скачал с Google Fonts, файл лежит в public/fonts */
+@font-face {
+  font-family: "Josefin Slab";
+  src: url("/fonts/JosefinSlab.woff2") format("woff2");
+  font-weight: 100 700;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 1400px;
+  margin: 0 auto;
+  font-family: "Josefin Slab", serif;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0.5px;
+  color: #000;
+}
+
+h1,
+h2 {
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+h1 {
+  margin: 32px 0;
+  font-size: 50px;
+  line-height: 60px;
+  text-align: center;
+}
+
+h2 {
+  margin: 25px 0;
+  font-size: 32px;
+  line-height: 38px;
+}
+
+p {
+  margin: 18px 0;
+}
+
+/* отступ только у первого абзаца после заголовка */
+h2 + p {
+  text-indent: 20px;
+}
+
+a {
+  color: #a66;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+ul {
+  list-style-type: square;
+}
+
+ol {
+  list-style-type: lower-alpha;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.ext-icon {
+  width: 18px;
+  height: 18px;
+  margin-left: 2px;
+  position: relative;
+  top: 2px;
+}
+
+header,
+footer {
+  border-top: 5px solid #a66;
+  border-bottom: 5px solid #a66;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* основная раскладка: текст, aside и меню в одну строку */
+.page {
+  display: flex;
+}
+
+.content {
+  flex: 4;
+  display: flex;
+}
+
+.articles {
+  flex: 5;
+  padding: 0 20px 20px;
+}
+
+aside {
+  flex: 3;
+  padding: 0 20px 20px;
+}
+
+nav {
+  flex: 1;
+  padding: 20px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  margin-bottom: 20px;
+}
+
+nav a {
+  display: block;
+  border: 1px solid #a66;
+  font-size: 25px;
+  line-height: 75px;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+nav a:hover {
+  background-color: #a66;
+  color: #fff;
+}
+
+/* планшет: aside уходит под текст */
+@media (max-width: 950px) {
+  h1 {
+    margin: 20px 0;
+    font-size: 44px;
+    line-height: 52px;
+  }
+
+  .content {
+    flex-direction: column;
+  }
+
+  nav {
+    flex: 0 0 200px;
+  }
+}
+
+/* телефон: всё в одну колонку, меню сверху полоской */
+@media (max-width: 725px) {
+  header {
+    padding: 10px 25px;
+    border-bottom: none;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 36px;
+    line-height: 44px;
+  }
+
+  h2 {
+    margin: 20px 0 10px;
+  }
+
+  .page {
+    flex-direction: column;
+  }
+
+  nav {
+    order: -1;
+    flex: none;
+    padding: 0 10px;
+    background-color: #a66;
+  }
+
+  nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+
+  nav li {
+    margin: 0 15px 0 0;
+  }
+
+  nav a {
+    border: none;
+    color: #fff;
+    line-height: 40px;
+    text-decoration: underline;
+  }
+
+  nav a:hover {
+    text-decoration: none;
+  }
+
+  footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
