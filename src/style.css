@@ -149,9 +149,9 @@ nav a.active {
   color: #fff;
 }
 
-/* See more вровень с маркерами списка */
+/* See more чуть правее заголовка */
 aside > a {
-  margin-left: 25px;
+  margin-left: 12px;
 }
 
 /* планшет: aside уходит под текст */
