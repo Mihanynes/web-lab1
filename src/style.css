@@ -143,9 +143,15 @@ nav a {
   transition: background-color 0.3s, color 0.3s;
 }
 
-nav a:hover {
+nav a:hover,
+nav a.active {
   background-color: #a66;
   color: #fff;
+}
+
+/* See more вровень с пунктами списка */
+aside > a {
+  margin-left: 40px;
 }
 
 /* планшет: aside уходит под текст */
@@ -210,7 +216,8 @@ nav a:hover {
     text-decoration: underline;
   }
 
-  nav a:hover {
+  nav a:hover,
+  nav a.active {
     text-decoration: none;
   }
 
