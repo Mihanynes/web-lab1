@@ -1,7 +1,7 @@
-/* шрифт скачал с Google Fonts, файл лежит в public/fonts */
+/* Шрифт скачан с Google Fonts. */
 @font-face {
   font-family: "Josefin Slab";
-  src: url("/fonts/JosefinSlab.woff2") format("woff2");
+  src: url("./assets/JosefinSlab.woff2") format("woff2");
   font-weight: 100 700;
 }
 

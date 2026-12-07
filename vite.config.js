@@ -2,6 +2,7 @@ import { defineConfig } from 'vite'
 
 // у сайта несколько html страниц, их надо перечислить для сборки
 export default defineConfig({
+  base: './',
   build: {
     rollupOptions: {
       input: {
